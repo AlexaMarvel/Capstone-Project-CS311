@@ -1,0 +1,202 @@
+text,label,category
+How do I reverse a list in Python without modifying the original list?,0,Programming
+What is the difference between a list and a tuple in Python?,0,Programming
+How does recursion work and when should I avoid using it?,0,Programming
+What is a closure in JavaScript and how is it useful?,0,Programming
+How do I handle exceptions using try and except blocks in Python?,0,Programming
+What is the difference between pass by value and pass by reference?,0,Programming
+How do hash maps handle collisions under the hood?,0,Programming
+What is the time complexity of binary search on a sorted array?,0,Programming
+How do I read and write JSON files safely in Python?,0,Programming
+What is the difference between synchronous and asynchronous programming?,0,Programming
+How do generators and the yield keyword work in Python?,0,Programming
+What is a race condition in multithreaded programs?,0,Programming
+How do I sort a list of dictionaries by a specific key in Python?,0,Programming
+What is the difference between an abstract class and an interface?,0,Programming
+How does garbage collection free unused memory in managed languages?,0,Programming
+What are list comprehensions and when are they preferred over loops?,0,Programming
+How do pointers work in C and what causes a segmentation fault?,0,Programming
+What is the difference between shallow copy and deep copy?,0,Programming
+How do decorators modify functions in Python?,0,Programming
+What is a deadlock and how can I prevent it in concurrent code?,0,Programming
+How do I merge two dictionaries in Python 3.9 and newer?,0,Programming
+What is the difference between == and is in Python?,0,Programming
+How does a stack differ from a queue in data structures?,0,Programming
+What is Big O notation and why do we use it to analyze algorithms?,0,Programming
+How do I write a unit test using pytest in Python?,0,Programming
+What is hoisting in JavaScript variable and function declarations?,0,Programming
+How do I iterate over both index and value in a Python loop?,0,Programming
+What is a binary search tree and how do you balance it?,0,Programming
+How do context managers with the with statement manage resources?,0,Programming
+What is the difference between a process and a thread?,0,Programming
+How do I remove duplicate items from a list while preserving order?,0,Programming
+What is polymorphism in object-oriented programming?,0,Programming
+How does a breadth-first search differ from a depth-first search?,0,Programming
+What are *args and **kwargs in Python function definitions?,0,Programming
+How do I debug a memory leak in a long-running application?,0,Programming
+What is a callback function and what is callback hell?,0,Programming
+How do I check if a string is a valid palindrome in code?,0,Programming
+What is method overriding versus method overloading?,0,Programming
+How does dynamic programming optimize overlapping subproblems?,0,Programming
+How do I use virtual environments to isolate project dependencies?,0,Programming
+What is the difference between a while loop and a for loop?,0,Programming
+How do sets work and when should I use a set instead of a list?,0,Programming
+What is tail call optimization and which languages support it?,0,Programming
+How do I format strings using f-strings in Python?,0,Programming
+What is a linked list and when is it faster than an array?,0,Programming
+How do promises and async/await simplify asynchronous code?,0,Programming
+What is encapsulation and why is it important in software design?,0,Programming
+How do I find the second largest number in an array?,0,Programming
+What is a syntax error versus a runtime error?,0,Programming
+How do I use enumerate and zip together in Python?,0,Programming
+What is a graph adjacency list versus an adjacency matrix?,0,Programming
+How do I slice a string or list using step values in Python?,0,Programming
+What is an infinite loop and how do I break out of it?,0,Programming
+How do static methods differ from class and instance methods?,0,Programming
+What is a priority queue and how is a heap used to implement it?,0,Programming
+How do I parse command-line arguments in a Python script?,0,Programming
+What is inheritance and what is the diamond problem?,0,Programming
+How do I check if two strings are anagrams of each other?,0,Programming
+What is short-circuit evaluation in boolean expressions?,0,Programming
+How do I modularize code across multiple files and packages?,0,Programming
+What is a lambda function and when should I use one?,0,Programming
+How do I handle integer overflow in fixed-width integer types?,0,Programming
+What is a trie data structure and where is it commonly used?,0,Programming
+How do I catch multiple specific exceptions in Python?,0,Programming
+What is immutability and why does it help prevent bugs?,0,Programming
+How do I implement binary search iteratively versus recursively?,0,Programming
+What is the difference between compiling and interpreting code?,0,Programming
+What is the difference between supervised and unsupervised learning?,1,Machine Learning
+How does gradient descent update model weights during training?,1,Machine Learning
+What is overfitting and how does dropout help prevent it?,1,Machine Learning
+How does the self-attention mechanism work in transformer models?,1,Machine Learning
+What is the bias-variance tradeoff in machine learning models?,1,Machine Learning
+How does transfer learning speed up training on new tasks?,1,Machine Learning
+"What is the difference between a training set, validation set, and test set?",1,Machine Learning
+How does backpropagation compute gradients through neural network layers?,1,Machine Learning
+Why is learning rate tuning critical for training neural networks?,1,Machine Learning
+What is a confusion matrix and how do precision and recall differ?,1,Machine Learning
+How does L1 regularization differ from L2 regularization?,1,Machine Learning
+What is cross-entropy loss and when is it used for classification?,1,Machine Learning
+How does k-fold cross-validation evaluate model generalization?,1,Machine Learning
+What is the vanishing gradient problem in deep neural networks?,1,Machine Learning
+How does batch normalization stabilize neural network training?,1,Machine Learning
+What is fine-tuning a pre-trained language model versus feature extraction?,1,Machine Learning
+How does a random forest combine predictions from decision trees?,1,Machine Learning
+What is data leakage and how can I prevent it in ML pipelines?,1,Machine Learning
+How does early stopping prevent a model from memorizing training data?,1,Machine Learning
+What is the difference between parametric and non-parametric models?,1,Machine Learning
+How does softmax convert raw logits into class probabilities?,1,Machine Learning
+What is gradient clipping and when does it prevent exploding gradients?,1,Machine Learning
+How do activation functions like ReLU and GELU introduce non-linearity?,1,Machine Learning
+What is ROC-AUC and what does it measure for binary classifiers?,1,Machine Learning
+How does Adam optimizer combine momentum and adaptive learning rates?,1,Machine Learning
+What is underfitting and how do you fix a high-bias model?,1,Machine Learning
+How do positional encodings help transformers understand token order?,1,Machine Learning
+What is class imbalance and how do class weights address it?,1,Machine Learning
+How does gradient boosting build trees sequentially to reduce error?,1,Machine Learning
+What is zero-shot classification versus fine-tuned classification?,1,Machine Learning
+How does mini-batch stochastic gradient descent compare to full-batch gradient descent?,1,Machine Learning
+What is the F1 score and why is it useful on imbalanced datasets?,1,Machine Learning
+How do word embeddings capture semantic similarity between words?,1,Machine Learning
+What is hyperparameter tuning and how do grid search and random search differ?,1,Machine Learning
+How does a support vector machine find the maximum-margin hyperplane?,1,Machine Learning
+What is catastrophic forgetting when fine-tuning neural networks?,1,Machine Learning
+How does beam search differ from greedy decoding during text generation?,1,Machine Learning
+What is a learning rate scheduler like cosine annealing used for?,1,Machine Learning
+How does k-nearest neighbors make predictions without a training phase?,1,Machine Learning
+What is temperature scaling in softmax probability calibration?,1,Machine Learning
+How do convolutional layers extract spatial features from inputs?,1,Machine Learning
+What is ensemble learning and why does combining diverse models help?,1,Machine Learning
+How does mean squared error differ from mean absolute error?,1,Machine Learning
+What is weight decay and how is it related to L2 regularization?,1,Machine Learning
+How do encoder-only models like BERT differ from decoder-only models?,1,Machine Learning
+What is precision at k and why is it used in ranking tasks?,1,Machine Learning
+How does data augmentation improve model robustness with limited data?,1,Machine Learning
+What is logistic regression and why is it a classification algorithm?,1,Machine Learning
+How do residual skip connections help train deeper networks?,1,Machine Learning
+What is label smoothing and how does it affect model confidence?,1,Machine Learning
+How does k-means clustering group unlabeled data points?,1,Machine Learning
+What is a validation loss curve showing when a model starts overfitting?,1,Machine Learning
+How does LoRA reduce trainable parameters during LLM fine-tuning?,1,Machine Learning
+What is cosine similarity and how is it used with embeddings?,1,Machine Learning
+How does a decision tree choose the best feature to split on?,1,Machine Learning
+What is out-of-distribution generalization in machine learning?,1,Machine Learning
+How does masked language modeling pre-train bidirectional encoders?,1,Machine Learning
+What is calibration error and why does model confidence matter?,1,Machine Learning
+How does naive Bayes calculate class probabilities using Bayes theorem?,1,Machine Learning
+What is gradient accumulation when GPU memory is limited?,1,Machine Learning
+How does subword tokenization like WordPiece handle rare words?,1,Machine Learning
+What is a confusion matrix error analysis workflow for classifiers?,1,Machine Learning
+How does contrastive learning shape embedding spaces?,1,Machine Learning
+What is model drift after deploying a machine learning model?,1,Machine Learning
+How does temperature affect exploration in reinforcement learning?,1,Machine Learning
+What is greedy versus top-p nucleus sampling in sequence models?,1,Machine Learning
+How do you evaluate a multi-class text classifier fairly?,1,Machine Learning
+How do I handle missing values in a pandas DataFrame?,2,Data Science
+What is the difference between imputation and dropping rows with missing data?,2,Data Science
+How do I detect and treat outliers in a numerical dataset?,2,Data Science
+"What is the difference between mean, median, and mode for skewed data?",2,Data Science
+How do I perform a groupby aggregation in pandas?,2,Data Science
+What is exploratory data analysis and what should I check first?,2,Data Science
+How do I normalize or standardize features before analysis?,2,Data Science
+What is correlation versus causation in observational data?,2,Data Science
+How do I join or merge two tables in pandas or SQL?,2,Data Science
+What is a p-value and how do I interpret statistical significance?,2,Data Science
+How do I handle high-cardinality categorical variables in tabular data?,2,Data Science
+What is one-hot encoding versus ordinal encoding for categorical features?,2,Data Science
+How do I check for duplicate rows and inconsistent formatting in data?,2,Data Science
+What is a confidence interval and how does sample size affect it?,2,Data Science
+How do I work with datetime columns and extract time features in pandas?,2,Data Science
+What is selection bias and how can it distort analytical conclusions?,2,Data Science
+How do I pivot or melt a DataFrame between wide and long formats?,2,Data Science
+What is feature engineering and how do domain features improve analysis?,2,Data Science
+How do I test whether two groups have a statistically significant difference?,2,Data Science
+What is Simpson's paradox and how can aggregated metrics mislead?,2,Data Science
+How do I identify multicollinearity among predictor variables?,2,Data Science
+What is data cleaning and why does it take so much time in projects?,2,Data Science
+How do I compute rolling averages or moving windows on time series data?,2,Data Science
+What is Type I error versus Type II error in hypothesis testing?,2,Data Science
+How do I handle class imbalance when analyzing survey or event data?,2,Data Science
+What is a distribution's skewness and how does log transformation help?,2,Data Science
+How do I aggregate SQL query results with GROUP BY and HAVING?,2,Data Science
+What is A/B testing and how do you check if a variant performed better?,2,Data Science
+How do I deal with noisy labels or inconsistent survey responses?,2,Data Science
+What is principal component analysis and when is it used for data exploration?,2,Data Science
+How do I filter rows using multiple boolean conditions in pandas?,2,Data Science
+What is survival analysis and when is it used instead of standard regression?,2,Data Science
+How do I create bins or quantiles from continuous numerical columns?,2,Data Science
+What is the difference between a SQL INNER JOIN and a LEFT JOIN?,2,Data Science
+How do I check data types and memory usage of a pandas DataFrame?,2,Data Science
+What is survivorship bias and how do you account for missing historical records?,2,Data Science
+How do I resample time series data from daily to weekly or monthly?,2,Data Science
+What is Spearman rank correlation versus Pearson correlation?,2,Data Science
+How do I clean text columns by removing extra whitespace or HTML tags?,2,Data Science
+What is data drift versus concept drift in production analytics?,2,Data Science
+How do I visualize distributions using histograms and box plots?,2,Data Science
+What is statistical power and how do you estimate required sample size?,2,Data Science
+How do I handle chained assignment warnings when updating a DataFrame?,2,Data Science
+What is a window function in SQL and how does ROW_NUMBER work?,2,Data Science
+How do I detect anomalies or unusual spikes in tabular metrics?,2,Data Science
+What is stratified sampling and why is it helpful for splitting data?,2,Data Science
+How do I summarize numerical columns with percentiles and quantiles?,2,Data Science
+What is a confusion matrix or precision-recall trade-off in fraud detection?,2,Data Science
+How do I combine data from multiple CSV or Parquet files cleanly?,2,Data Science
+What is a confounding variable and how do you control for it?,2,Data Science
+How do I handle imbalanced categories when computing group summaries?,2,Data Science
+What is z-score standardization versus min-max scaling?,2,Data Science
+How do I inspect summary statistics and missingness across all columns?,2,Data Science
+What is multiple testing correction and why does p-hacking happen?,2,Data Science
+How do I reshape messy multi-index columns in a pandas DataFrame?,2,Data Science
+What is data lineage and why is tracking transformations important?,2,Data Science
+How do I compute cumulative sums and percentage changes in pandas?,2,Data Science
+What is exploratory correlation analysis with heatmaps and scatter matrices?,2,Data Science
+How do I handle timezone-aware timestamps in data pipelines?,2,Data Science
+What is non-response bias in datasets collected from users?,2,Data Science
+How do I apply a custom function across rows or columns in pandas?,2,Data Science
+What is variance inflation factor and what threshold signals collinearity?,2,Data Science
+How do I compare two distributions using summary metrics and plots?,2,Data Science
+What is data quality validation and how do I check schema constraints?,2,Data Science
+How do I calculate conversion rates and funnel metrics from event logs?,2,Data Science
+What is bootstrapping and how is it used to estimate uncertainty?,2,Data Science
+"How do I document dataset assumptions, caveats, and limitations?",2,Data Science
