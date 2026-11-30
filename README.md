@@ -1,4 +1,4 @@
-### Final Project
+### Advanced AI Programming Final Project
 
 ---
 Executed cells: 7
