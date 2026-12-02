@@ -45,5 +45,3 @@ Error analysis on the fine-tuned DistilBERT model shows how shared domain vocabu
 ## Future Work
 
 * **Expand and Diversify the Corpus:** Gather 600–1,000 authentic student questions from course discussion forums and StackOverflow tags to test how well the model handles noisy, informal phrasing.
-* **5-Fold Stratified Cross-Validation:** Swap out the single 30-question test split for 5-fold cross-validation so I can report mean accuracy and standard deviation across all 201 questions.
-* **Multi-Label Classification & Layer-Wise Unfreezing:** Add support for multiple labels (like `[Programming, Data Science]`) on overlapping topics, and test unfreezing just the top two DistilBERT encoder layers to balance compute cost against accuracy.
